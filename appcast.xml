@@ -4,14 +4,14 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Project Folio for macOS</title>
     <item>
-      <title>Project Folio 0.3.18</title>
-      <sparkle:version>0.3.18</sparkle:version>
-      <sparkle:shortVersionString>0.3.18</sparkle:shortVersionString>
+      <title>Project Folio 0.3.19</title>
+      <sparkle:version>0.3.19</sparkle:version>
+      <sparkle:shortVersionString>0.3.19</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/kdoooh000h/project-folio-downloads/releases/download/v0.3.18/ProjectFolio-v0.3.18-macos-arm64.dmg" length="42864089" type="application/octet-stream" sparkle:edSignature="6QOnr8rlBsEyFpSGrU5I60UFfRQt6aC1xE1/ixPjtH1F8jrX3fAWNK3tYG0Um2eCPKmASH+NZnXXgrOtuA3fDA=="></enclosure>
+      <enclosure url="https://github.com/kdoooh000h/project-folio-downloads/releases/download/v0.3.19/ProjectFolio-v0.3.19-macos-arm64.dmg" length="42929612" type="application/octet-stream" sparkle:edSignature="34zUNZwLDx0foujZa2UUWnIGRuAgdoSNxR9ap+ABi8aSoNW3BAWJrHjbS+5/lUCc9soevVkNtArmvCFqmtzdDw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: QXa9O5qOnEI8SthFH5GV3TpbHk6jx8Wcx4Hj9ZD+3+Et45Fcf2MXwUkryDoyYNuvln5mKlMtTyitu5xMuYbnCw==
+edSignature: 8B02mb9cF6VC+vK4V9pDNAD97ArMJBz7XL30n09BuMBI+XsKtrJVyh5unwO47FlnX1NabtuCj4uOu03AEM6KCg==
 length: 1022
 -->
