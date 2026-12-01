@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Project Folio for macOS</title>
+    <item>
+      <title>Project Folio 0.3.17</title>
+      <sparkle:version>0.3.17</sparkle:version>
+      <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/kdoooh000h/project-folio-downloads/releases/download/v0.3.17/ProjectFolio-v0.3.17-macos-arm64.dmg" length="42863935" type="application/octet-stream" sparkle:edSignature="5OitkNmProC1d6HCCbyXqhntH+NmBKWv2AFKFJviW+ZO7XsvWPUEv+9rkzyPZx/DzKpHHsUl45wNi2eMJI0HDA=="></enclosure>
+    </item>
+  </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 3kNX0+LhnGLuwhAUcXWVI0RxlSfflWsX3i8K4tL8N4OeR2uf6AriPvd7MdDrZskMbmLBQN3SXG4gDl+5+SgvDQ==
+length: 1022
+-->
